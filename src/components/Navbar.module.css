@@ -1,0 +1,209 @@
+.navbar {
+  width: 100%;
+  background: #16191F;
+  border-bottom: 0.94px solid rgba(196, 158, 120, 0.2);
+  height: 91px;
+  display: flex;
+  align-items: center;
+  padding: 0 100px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logoImg {
+  height: 44px;
+  display: block;
+  object-fit: contain;
+}
+
+.nav {
+  margin-left: 72px;
+}
+
+.navList {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLink {
+  font-family: var(--font-aboreto);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.314px;
+  text-transform: uppercase;
+  color: #FFFEFC;
+  text-decoration: none;
+  transition: color 0.2s;
+  line-height: 19px;
+  white-space: nowrap;
+}
+
+.navLink:hover {
+  color: #C49E78;
+}
+
+.ctaBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 17px;
+  border: 0.94px solid #C49E78;
+  font-family: var(--font-aboreto);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 1.314px;
+  text-transform: uppercase;
+  color: #C49E78;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+  height: 41.53px;
+  margin-left: 32px;
+}
+
+.ctaBtn:hover {
+  background: #C49E78;
+  color: #16191F;
+}
+
+/* ── Hamburger button ── */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  z-index: 200;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #FFF7F0;
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  transform-origin: center;
+}
+
+/* Animate to X when open */
+.hamburgerOpen span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburgerOpen span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburgerOpen span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── Mobile menu overlay ── */
+.mobileMenu {
+  display: none;
+  position: fixed;
+  top: 91px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #16191F;
+  z-index: 99;
+  padding: 48px 32px;
+  overflow-y: auto;
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobileMenuOpen {
+  transform: translateX(0);
+}
+
+.mobileNavList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid rgba(196, 158, 120, 0.15);
+}
+
+.mobileNavLink {
+  display: block;
+  font-family: var(--font-aboreto);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #FFFEFC;
+  text-decoration: none;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(196, 158, 120, 0.15);
+  transition: color 0.2s;
+}
+
+.mobileNavLink:hover { color: #C49E78; }
+
+.mobileCtaBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 32px;
+  padding: 17px 24px;
+  border: 1px solid #C49E78;
+  font-family: var(--font-aboreto);
+  font-size: 15px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #C49E78;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.mobileCtaBtn:hover {
+  background: #C49E78;
+  color: #16191F;
+}
+
+/* ── Responsive breakpoints ── */
+@media (max-width: 1024px) {
+  .navbar { padding: 0 40px; }
+  .nav { display: none; }
+  .ctaBtn { display: none; }
+  .hamburger { display: flex; }
+  .mobileMenu { display: block; }
+}
+
+@media (max-width: 480px) {
+  .navbar { padding: 0 20px; }
+}

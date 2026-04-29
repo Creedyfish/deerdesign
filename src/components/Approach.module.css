@@ -1,0 +1,148 @@
+.section {
+  background: #FFF7F0;
+  padding: 90px 100px;
+}
+
+.container {
+  max-width: 1007px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+.heading {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 45.1px;
+  line-height: 56.3px;
+  color: #16191F;
+  text-align: center;
+}
+
+/* Steps row */
+.stepsRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+}
+
+.stepGroup {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 200px;
+}
+
+.circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 46px;
+  background: #16191F;
+  border: 2px solid #C49E78;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.number {
+  font-family: var(--font-cormorant);
+  font-weight: 500;
+  font-size: 46px;
+  line-height: 1;
+  color: #C49E78;
+}
+
+.label {
+  font-family: var(--font-aboreto);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 18.8px;
+  color: #16191F;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  padding-bottom: 44px; /* aligns arrow baseline with circle centers */
+}
+
+/* Body text */
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+  max-width: 967px;
+}
+
+.body p {
+  font-family: var(--font-cormorant);
+  font-size: 22px; /* Adjusted to match proportional size of Cormorant */
+  line-height: 30px;
+  color: #16191F;
+  font-weight: 400;
+}
+
+/* CTA */
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #C49E78;
+  color: #16191F;
+  font-family: var(--font-aboreto);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 17px 32px;
+  height: 54px;
+  min-width: 297px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.ctaBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ── Approach responsive ── */
+@media (max-width: 1024px) {
+  .section { padding: 70px 40px; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 24px; }
+  .stepsRow { flex-direction: column; gap: 32px; }
+  .stepGroup { flex-direction: column; align-items: center; gap: 32px; }
+  .arrow { display: none; }
+  .heading { font-size: 34px; line-height: 44px; }
+  .ctaBtn { width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 48px 20px; }
+  .step { width: 160px; }
+}
+

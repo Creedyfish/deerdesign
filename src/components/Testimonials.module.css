@@ -1,0 +1,225 @@
+.section {
+  background: #16191F;
+  padding: 90px 100px 91px;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.label {
+  font-family: var(--font-aboreto);
+  font-size: 15px;
+  letter-spacing: 2.628px;
+  text-transform: uppercase;
+  color: #C49E78;
+  line-height: 19px;
+}
+
+.heading {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 56.32px;
+  line-height: 56.3px;
+  color: #FFF7F0;
+  text-align: center;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.tab {
+  font-family: var(--font-aboreto);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #C49E78;
+  border: 1.5px solid #C49E78;
+  border-radius: 23px;
+  padding: 3px 21px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.tabActive {
+  background: #C49E78;
+  color: #FFFEFC;
+}
+
+.tab:hover:not(.tabActive) {
+  background: rgba(196, 158, 120, 0.1);
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  width: 100%;
+}
+
+.card {
+  flex: 1;
+  background: linear-gradient(180deg, rgba(255, 247, 240, 0.06) 0%, rgba(255, 247, 240, 0.01) 100%);
+  border: 1px solid rgba(196, 158, 120, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.1); /* Subtle top highlight */
+  border-radius: 13.14px;
+  padding: 35px 41px 29px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  min-height: 436px;
+  box-shadow: 0px 24px 48px -12px rgba(0, 0, 0, 0.5), inset 0px 1px 2px rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.quoteIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quote {
+  font-family: var(--font-montserrat);
+  font-style: italic;
+  font-size: 22px;
+  line-height: 30px;
+  color: #FFF7F0;
+  text-align: center;
+  font-weight: 400;
+  flex: 1;
+}
+
+.author {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 1.88px solid #C49E78;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(196, 158, 120, 0.1);
+  flex-shrink: 0;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.authorName {
+  font-family: var(--font-aboreto);
+  font-size: 16.9px;
+  font-weight: 400;
+  line-height: 26px;
+  color: #C49E78;
+  display: block;
+}
+
+.authorRole {
+  font-family: var(--font-montserrat);
+  font-style: italic;
+  font-size: 14px;
+  line-height: 26px;
+  color: rgba(255, 247, 240, 0.6);
+  display: block;
+}
+
+/* Dots */
+.dots {
+  display: flex;
+  flex-direction: row;
+  gap: 7.51px;
+  align-items: center;
+}
+
+.dot {
+  width: 11.26px;
+  height: 11.26px;
+  border-radius: 50%;
+  background: rgba(255, 247, 240, 0.2);
+  display: block;
+}
+
+.dotActive {
+  width: 30px;
+  height: 11.26px;
+  border-radius: 999px;
+  background: #C49E78;
+}
+
+/* CTA */
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #C49E78;
+  color: #16191F;
+  font-family: var(--font-aboreto);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 17px 32px;
+  height: 54px;
+  min-width: 327px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.ctaBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ── Testimonials responsive ── */
+@media (max-width: 1024px) {
+  .section { padding: 70px 40px; }
+  .heading { font-size: 44px; line-height: 50px; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 24px; }
+  .cards { flex-direction: column; gap: 20px; }
+  .card { min-height: unset; }
+  .heading { font-size: 36px; line-height: 44px; }
+  .ctaBtn { width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 48px 20px; }
+  .tabs { flex-wrap: wrap; justify-content: center; }
+}
+

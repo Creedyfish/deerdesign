@@ -1,0 +1,183 @@
+.section {
+  background: #FFF7F0;
+  padding: 90px 100px;
+}
+
+.container {
+  max-width: 1202px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.label {
+  font-family: var(--font-aboreto);
+  font-size: 15px;
+  letter-spacing: 2.628px;
+  text-transform: uppercase;
+  color: #C49E78;
+  line-height: 19px;
+}
+
+.heading {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 56.32px;
+  line-height: 56.3px;
+  color: #16191F;
+  text-align: center;
+}
+
+.subtitle {
+  font-family: var(--font-cormorant);
+  font-size: 22px; /* Adjusted to match proportional size of Cormorant */
+  line-height: 30px;
+  color: #16191F;
+  text-align: center;
+  max-width: 665px;
+  font-weight: 400;
+}
+
+/* Partner card grid */
+.grid {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card {
+  width: 278px;
+  height: 420px;
+  border-radius: 10.7px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0px 15px 19px -3.82px rgba(0,0,0,0.12), 0px 6px 7.6px -4.6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 24px 32px -6px rgba(0,0,0,0.2);
+}
+
+.cardBg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  border-radius: 10.7px;
+}
+
+.grayscale {
+  filter: grayscale(100%);
+}
+
+.cardPhoto {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px 20px;
+  border-radius: 10.7px;
+  overflow: hidden;
+}
+
+.photoOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 40%,
+    rgba(22, 25, 31, 0.85) 100%
+  );
+  border-radius: 10.7px;
+}
+
+.cardInfo {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cardName {
+  font-family: var(--font-aboreto);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #FFF7F0;
+}
+
+.cardTitle {
+  font-family: var(--font-montserrat);
+  font-style: italic;
+  font-size: 14px;
+  line-height: 22px;
+  color: #C49E78;
+  font-weight: 400;
+}
+
+/* CTA */
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #C49E78;
+  color: #16191F;
+  font-family: var(--font-aboreto);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 17px 27px;
+  height: 54px;
+  min-width: 260px;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.ctaBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ── Partners responsive ── */
+@media (max-width: 1024px) {
+  .section { padding: 70px 40px; }
+  .grid { flex-wrap: wrap; justify-content: center; gap: 28px; }
+  .card { width: 260px; height: 380px; }
+  .heading { font-size: 44px; line-height: 50px; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 24px; }
+  .grid { gap: 20px; }
+  .card { width: calc(50% - 10px); min-width: 220px; height: 340px; }
+  .heading { font-size: 36px; line-height: 44px; }
+}
+
+@media (max-width: 540px) {
+  .card { width: 100%; max-width: 320px; height: 380px; }
+  .ctaBtn { width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 48px 20px; }
+}
+

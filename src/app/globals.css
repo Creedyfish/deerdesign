@@ -1,0 +1,187 @@
+/* ============================================================
+   DEER DESIGNER FAMILY LAW — DESIGN SYSTEM
+   Extracted from Figma: Design-to-Code-test
+   ============================================================ */
+
+/* --- Google Fonts --- */
+/* Removed @import as we are using next/font/google in layout.tsx */
+
+/* --- CSS Reset & Base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Design Tokens --- */
+:root {
+  /* Colors */
+  --color-dark-primary:   #16191F;
+  --color-dark-topbar:    #12161E;
+  --color-cream:          #FFF7F0;
+  --color-gold:           #C49E78;
+  --color-pure-white:     #FFFEFC;
+  --color-cocoa-ash:      #523F3F;
+
+  /* Text on dark */
+  --color-text-dark-muted:   rgba(255, 247, 240, 0.6);
+  --color-text-dark-body:    rgba(255, 247, 240, 0.8);
+  --color-text-dark-card:    rgba(255, 247, 240, 0.7);
+
+  /* Borders */
+  --border-gold-subtle:      rgba(196, 158, 120, 0.2);
+  --border-gold-card:        rgba(196, 158, 120, 0.1);
+  --border-white-subtle:     rgba(255, 247, 240, 0.1);
+
+
+  /* Font sizes */
+  --fs-h2:         56.32px;
+  --fs-h3-italic:  45.06px;
+  --fs-h4:         18.77px;
+  --fs-body:       18.77px;
+  --fs-label:      15.02px;
+  --fs-subheading: 16px;
+  --fs-nav:        14px;
+  --fs-button:     16px;
+  --fs-testimonial-quote: 26px;
+
+  /* Letter spacing */
+  --ls-label:      2.628px;
+  --ls-subheading: 2.8px;
+  --ls-button:     1.4px;
+  --ls-nav:        1.314px;
+
+  /* Line heights */
+  --lh-h2:   56px;
+  --lh-body: 27px;
+
+  /* Spacing */
+  --section-padding-v: 90px;
+  --section-padding-h: 100px;
+  --content-max-width: 1240px;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-montserrat);
+  background-color: var(--color-dark-primary);
+  color: var(--color-pure-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ============================================================
+   SHARED UTILITIES
+   ============================================================ */
+.container {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.section-label {
+  font-family: var(--font-aboreto);
+  font-size: var(--fs-label);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--color-gold);
+  line-height: 19px;
+}
+
+.section-heading {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  color: var(--color-pure-white);
+}
+
+.section-heading.dark {
+  color: var(--color-dark-primary);
+}
+
+.body-text {
+  font-family: var(--font-montserrat);
+  font-weight: 400;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-family: var(--font-aboreto);
+  font-size: var(--fs-button);
+  font-weight: 400;
+  letter-spacing: var(--ls-button);
+  text-transform: uppercase;
+  padding: 17px 27px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  line-height: 20px;
+}
+
+.btn:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+.btn-gold {
+  background: var(--color-gold);
+  color: var(--color-dark-primary);
+  border: none;
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--color-pure-white);
+  border: 1px solid var(--color-pure-white);
+}
+
+.btn-outline-gold {
+  background: transparent;
+  color: var(--color-dark-primary);
+  border: 1px solid var(--color-gold);
+}
+
+.btn-arrow::after {
+  content: '→';
+  display: inline-block;
+}
+
+/* Arrow icon SVG inline */
+.arrow-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}

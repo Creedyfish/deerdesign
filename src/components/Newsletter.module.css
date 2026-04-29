@@ -1,0 +1,152 @@
+.section {
+  background: #FFF7F0;
+  padding: 90px 100px;
+}
+
+.inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 64px;
+}
+
+/* Left content */
+.content {
+  flex: 0 0 572px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.label {
+  font-family: var(--font-aboreto);
+  font-size: 15px;
+  letter-spacing: 2.628px;
+  text-transform: uppercase;
+  color: #523F3F;
+  line-height: 19px;
+}
+
+.heading {
+  font-family: var(--font-cormorant);
+  font-size: 45px;
+  line-height: 56px;
+  color: #16191F;
+  font-weight: 400;
+  display: block;
+}
+
+.headingGold {
+  color: #C49E78;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.bulletList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bulletList li {
+  font-family: var(--font-cormorant);
+  font-size: 22px; /* Adjusted to match proportional size of Cormorant */
+  line-height: 30px;
+  color: #16191F;
+  padding-left: 16px;
+  position: relative;
+}
+
+.bulletList li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #16191F;
+}
+
+.footnote {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-size: 22px; /* Adjusted to match proportional size of Cormorant */
+  line-height: 30px;
+  color: #16191F;
+}
+
+/* Right form */
+.form {
+  flex: 0 0 475px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  justify-content: center;
+}
+
+.formGroup {
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  height: 52px;
+  padding: 12px 16px;
+  background: #FFFFFF;
+  border: 2px solid rgba(43, 43, 43, 0.2);
+  border-radius: 4px;
+  font-family: var(--font-montserrat);
+  font-size: 16px;
+  line-height: 27px;
+  color: rgba(10, 10, 10, 0.5);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  border-color: #C49E78;
+  color: #16191F;
+}
+
+.submitBtn {
+  width: 100%;
+  height: 54px;
+  background: #C49E78;
+  color: #16191F;
+  font-family: var(--font-aboreto);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+  margin-top: 8px;
+}
+
+.submitBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ── Newsletter responsive ── */
+@media (max-width: 1024px) {
+  .section { padding: 70px 40px; }
+  .inner { flex-direction: column; gap: 40px; }
+  .content { flex: unset; width: 100%; }
+  .form { flex: unset; width: 100%; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 24px; }
+  .heading { font-size: 36px; line-height: 46px; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 48px 20px; }
+  .heading { font-size: 30px; line-height: 40px; }
+}
+

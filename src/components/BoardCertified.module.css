@@ -1,0 +1,105 @@
+.section {
+  background: #FFF7F0;
+  padding: 90px 100px;
+}
+
+.inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 80px;
+}
+
+/* Real certified badge image */
+.certifiedImg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  display: block;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.headingGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.headingItalic {
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-size: 45px;
+  line-height: 56px;
+  color: #16191F;
+  font-weight: 400;
+}
+
+.headingGold {
+  display: block;
+  font-family: var(--font-cormorant);
+  font-style: italic;
+  font-size: 45px;
+  line-height: 56px;
+  color: #C49E78;
+  font-weight: 400;
+}
+
+.body {
+  font-family: var(--font-cormorant);
+  font-size: 22px; /* Adjusted to match proportional size of Cormorant */
+  line-height: 30px;
+  color: #16191F;
+  font-weight: 400;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #C49E78;
+  color: #16191F;
+  font-family: var(--font-aboreto);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 17px 22px;
+  text-decoration: none;
+  height: 54px;
+  transition: opacity 0.2s, transform 0.2s;
+  align-self: flex-start;
+}
+
+.ctaBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ── Board Certified responsive ── */
+@media (max-width: 1024px) {
+  .section { padding: 70px 40px; }
+  .inner { flex-direction: column; align-items: center; gap: 48px; text-align: center; }
+  .certifiedImg { max-width: 280px; }
+  .ctaBtn { align-self: center; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 60px 24px; }
+  .headingItalic, .headingGold { font-size: 36px; line-height: 46px; }
+}
+
+@media (max-width: 480px) {
+  .section { padding: 48px 20px; }
+  .certifiedImg { max-width: 220px; }
+}
+

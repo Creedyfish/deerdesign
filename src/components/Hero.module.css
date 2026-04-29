@@ -1,0 +1,204 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 693px;
+  background: #16191F;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0 100px;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  background-image: url('/images/hero-background.jpg'),
+    url('https://images.unsplash.com/photo-1511895426328-dc8714191011?w=1440&q=80');
+  background-size: cover;
+  background-position: center top;
+  opacity: 0.55;
+  z-index: 0;
+}
+
+.bgGradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(22, 25, 31, 0.75) 0%,
+    rgba(22, 25, 31, 0.3) 60%,
+    rgba(22, 25, 31, 0.05) 100%
+  );
+  z-index: 1;
+}
+
+/* Decorative arc — right side matching Figma */
+.arcLeft {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.arcRight {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Glassmorphism Card — centered matching Figma */
+.card {
+  position: relative;
+  z-index: 2;
+  width: min(870px, 90vw);
+  background: rgba(22, 25, 31, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0px 25px 50px -12px rgba(0, 0, 0, 0.35);
+  border-radius: 16px;
+  padding: 56px 60px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.headingWrapper {
+  text-align: left;
+}
+
+.heading {
+  font-family: var(--font-cormorant);
+  font-size: 72px;
+  line-height: 79px;
+  text-align: center;
+  color: #FFF7F0;
+  font-weight: 400;
+}
+
+.headingItalic {
+  font-style: italic;
+  font-weight: 400;
+}
+
+.headingGold {
+  color: #C49E78;
+  font-style: normal;
+  font-weight: 500;
+}
+
+.subtitle {
+  font-family: var(--font-cormorant);
+  font-size: 20px;
+  line-height: 29.3px;
+  text-align: center;
+  color: rgba(255, 247, 240, 0.8);
+  max-width: 630px;
+  font-weight: 400;
+}
+
+.badge {
+  font-family: var(--font-aboreto);
+  font-size: 13px;
+  letter-spacing: 2.2px;
+  text-transform: uppercase;
+  color: #C49E78;
+  line-height: 19px;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btnCallNow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #C49E78;
+  color: #16191F;
+  font-family: var(--font-aboreto);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 17px 27px;
+  min-width: 180px;
+  height: 54px;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.btnCallNow:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btnSchedule {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #FFFEFC;
+  font-family: var(--font-aboreto);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 17px 27px;
+  min-width: 280px;
+  height: 54px;
+  border: 1px solid rgba(255, 254, 252, 0.7);
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.btnSchedule:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: #FFFEFC;
+}
+
+.arrowIcon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ── Hero responsive ── */
+@media (max-width: 1024px) {
+  .hero { padding: 0 40px; height: auto; min-height: 580px; }
+  .heading { font-size: 56px; line-height: 62px; }
+  .card { padding: 44px 40px; }
+  .arcLeft, .arcRight { display: none; }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 0 20px; min-height: 520px; }
+  .heading { font-size: 42px; line-height: 50px; }
+  .subtitle { font-size: 17px; }
+  .card { padding: 36px 24px; }
+  .buttons { flex-direction: column; gap: 12px; }
+  .btnCallNow, .btnSchedule { width: 100%; min-width: unset; justify-content: center; }
+}
+
+@media (max-width: 480px) {
+  .heading { font-size: 34px; line-height: 42px; }
+  .subtitle { font-size: 16px; }
+}
+
